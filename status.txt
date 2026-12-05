@@ -1,0 +1,40 @@
+00:13:13 budget (GITHUB_TOKEN, limit 5000): core 1774, graphql 4997, queue 0, busy 0/54
+00:13:13 review disk: 76566 MB free, checkout budget 54
+00:13:13 budget pace: 5 calls/min, 25 min to reset, slots allowed 16
+00:13:29 budget (GITHUB_TOKEN, limit 5000): core 1773, graphql 4997, queue 0, busy 0/54
+00:13:29 review disk: 76566 MB free, checkout budget 54
+00:13:29 budget pace: 4 calls/min, 24 min to reset, slots allowed 16
+00:13:43 budget (GITHUB_TOKEN, limit 5000): core 1772, graphql 4997, queue 0, busy 0/54
+00:13:43 review disk: 76566 MB free, checkout budget 54
+00:13:43 budget pace: 4 calls/min, 24 min to reset, slots allowed 16
+00:13:58 budget (GITHUB_TOKEN, limit 5000): core 1771, graphql 4997, queue 0, busy 0/54
+00:13:58 review disk: 76566 MB free, checkout budget 54
+00:13:58 budget pace: 4 calls/min, 24 min to reset, slots allowed 16
+00:14:14 budget (GITHUB_TOKEN, limit 5000): core 1770, graphql 4997, queue 0, busy 0/54
+00:14:14 review disk: 76566 MB free, checkout budget 54
+00:14:14 budget pace: 3 calls/min, 24 min to reset, slots allowed 16
+00:14:26 pending: previous rejection reasons unavailable
+00:14:28 budget (GITHUB_TOKEN, limit 5000): core 1768, graphql 4997, queue 0, busy 0/54
+00:14:28 review disk: 76566 MB free, checkout budget 54
+00:14:28 budget pace: 4 calls/min, 23 min to reset, slots allowed 16
+00:14:43 budget (GITHUB_TOKEN, limit 5000): core 1767, graphql 4997, queue 0, busy 0/54
+00:14:43 review disk: 76566 MB free, checkout budget 54
+00:14:43 budget pace: 4 calls/min, 23 min to reset, slots allowed 16
+00:14:58 budget (GITHUB_TOKEN, limit 5000): core 1766, graphql 4997, queue 0, busy 0/54
+00:14:58 review disk: 76566 MB free, checkout budget 54
+00:14:58 budget pace: 4 calls/min, 23 min to reset, slots allowed 16
+00:15:14 budget (GITHUB_TOKEN, limit 5000): core 1765, graphql 4997, queue 0, busy 0/54
+00:15:14 review disk: 76566 MB free, checkout budget 54
+00:15:14 budget pace: 3 calls/min, 23 min to reset, slots allowed 16
+00:15:28 budget (GITHUB_TOKEN, limit 5000): core 1764, graphql 4997, queue 0, busy 0/54
+00:15:28 review disk: 76566 MB free, checkout budget 54
+00:15:28 budget pace: 3 calls/min, 22 min to reset, slots allowed 16
+00:15:43 budget (GITHUB_TOKEN, limit 5000): core 1763, graphql 4997, queue 0, busy 0/54
+00:15:43 review disk: 76566 MB free, checkout budget 54
+00:15:43 budget pace: 3 calls/min, 22 min to reset, slots allowed 16
+00:15:59 budget (GITHUB_TOKEN, limit 5000): core 1762, graphql 4997, queue 0, busy 0/54
+00:15:59 review disk: 76566 MB free, checkout budget 54
+00:15:59 budget pace: 3 calls/min, 22 min to reset, slots allowed 16
+00:16:13 budget (GITHUB_TOKEN, limit 5000): core 1761, graphql 4997, queue 0, busy 0/54
+00:16:13 review disk: 76566 MB free, checkout budget 54
+00:16:13 budget pace: 3 calls/min, 22 min to reset, slots allowed 16
